@@ -1,6 +1,7 @@
  <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E7,50:F4B6D2,100:E8A6C8&height=180&section=header" width="100%" alt="Pastel pink header"/>
 </p>
+hihi
 
 <h1 align="center">🎀 Resume Analyzer</h1>
 
