@@ -5,6 +5,7 @@
 
 <h1 align="center">🎀 Resume Analyzer</h1>
 
+
 <p align="center">
   <strong>A Client-Side Resume Evaluation System</strong>
 </p>
